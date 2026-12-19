@@ -1,0 +1,70 @@
+{
+ "versao": "2.03",
+ "base": "2.02",
+ "notas": "😈 Demoníacos completos: todas as criaturas do reino Demoníaco agora atacam no estilo novo.\n✨ Mais duas criaturas Elementais ganharam animação nova.",
+ "tamanho": 1266085160,
+ "sha256": "550ae03af8261089d222f2c8bf9fedad6aa5d890fb6f4fa5239a51f982335175",
+ "partes": [
+  {
+   "nome": "parte-00.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-01.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-02.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-03.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-04.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-05.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-06.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-07.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-08.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-09.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-10.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-11.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-12.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-13.bin",
+   "tamanho": 31085160
+  }
+ ],
+ "patch": {
+  "nome": "patch-2.03.pck",
+  "tamanho": 49760132,
+  "sha256": "9816821985a1a6c0bc9b4754bd54da3e4f0f397a4bb15960d65462095f9acf14"
+ }
+}
