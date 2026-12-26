@@ -1,0 +1,70 @@
+{
+ "versao": "2.11",
+ "base": "2.02",
+ "notas": "🎁 Repetir missão: se você vencer, repetir e vencer de novo, agora aparecem TODAS as cartas ganhas na hora de revelar. Antes, a carta da primeira vitória ia para a coleção mas não era mostrada.",
+ "tamanho": 1266085160,
+ "sha256": "550ae03af8261089d222f2c8bf9fedad6aa5d890fb6f4fa5239a51f982335175",
+ "partes": [
+  {
+   "nome": "parte-00.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-01.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-02.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-03.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-04.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-05.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-06.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-07.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-08.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-09.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-10.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-11.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-12.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-13.bin",
+   "tamanho": 31085160
+  }
+ ],
+ "patch": {
+  "nome": "patch-2.11.pck",
+  "tamanho": 65140520,
+  "sha256": "979d6c06e9bc836f5df607785c15f345add6d1320e0a7a19a72a2e8e9c68551d"
+ }
+}
