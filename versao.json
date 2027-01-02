@@ -1,0 +1,94 @@
+{
+ "versao": "2.51",
+ "base": "2.28",
+ "notas": "👑 Perfil e modos de jogo mostram certinho quantos campeões você já venceu.",
+ "tamanho": 1863569272,
+ "sha256": "e066bf4198be4f71ea0a6faeb70e35d994ec35fd780e4f463853cdd43be399a3",
+ "partes": [
+  {
+   "nome": "parte-00.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-01.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-02.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-03.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-04.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-05.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-06.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-07.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-08.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-09.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-10.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-11.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-12.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-13.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-14.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-15.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-16.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-17.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-18.bin",
+   "tamanho": 95000000
+  },
+  {
+   "nome": "parte-19.bin",
+   "tamanho": 58569272
+  }
+ ],
+ "patch": {
+  "nome": "patch-2.51.pck",
+  "tamanho": 99654120,
+  "sha256": "9321aeb7c74ea970fad57ea1c81eeed62c6d421881e54972e79701089a483ffe"
+ }
+}
